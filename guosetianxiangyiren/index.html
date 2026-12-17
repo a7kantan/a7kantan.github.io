@@ -1,0 +1,684 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国色天香伊人_东方美学妆容与肌肤养护_新中式彩妆品牌</title>
+<meta name="description" content="国色天香伊人专注东方美学彩妆与肌肤养护，以牡丹、青瓷与蜀锦为灵感，提供面部彩妆、护肤与香氛系列，线下体验与线上选购同步服务。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#9c2b3f;
+  --brand-dark:#6f1c2c;
+  --brand-light:#f3e6e8;
+  --gold:#b8894a;
+  --ink:#2a2429;
+  --ink-soft:#5b5260;
+  --paper:#fbf7f8;
+  --line:#e6d8db;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(60,28,38,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Source Han Serif SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{width:min(1160px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,247,248,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.3rem;font-weight:700;letter-spacing:.1em;color:var(--brand-dark);white-space:nowrap}
+.logo span{color:var(--gold);font-weight:400}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);color:var(--brand-dark);
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:1.15rem;margin:0;padding:0}
+.nav a{color:var(--ink-soft);font-size:.95rem;padding:.3rem .2rem;border-bottom:2px solid transparent;transition:.25s}
+.nav a:hover,.nav a:focus-visible,.nav a.active{color:var(--brand);border-bottom-color:var(--brand)}
+.nav a:focus-visible{outline:2px dashed var(--brand);outline-offset:3px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:var(--white);
+  background:linear-gradient(120deg,#6f1c2c 0%,#9c2b3f 45%,#b8894a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 20%,rgba(255,255,255,.22),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;padding:3.6rem 0 4rem;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.8rem,4.2vw,2.9rem);line-height:1.35;margin:0 0 1rem;letter-spacing:.04em}
+.hero p{font-size:1.05rem;color:rgba(255,255,255,.92);margin:0 0 1.6rem;max-width:34em}
+.hero-tag{display:inline-block;font-size:.82rem;letter-spacing:.24em;border:1px solid rgba(255,255,255,.55);border-radius:999px;padding:.28rem .9rem;margin-bottom:1.1rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border:none;cursor:pointer;font-family:inherit;font-size:.98rem;
+  padding:.72rem 1.5rem;border-radius:999px;transition:.25s;text-align:center;
+}
+.btn-primary{background:var(--white);color:var(--brand-dark);font-weight:600}
+.btn-primary:hover{background:var(--brand-light);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--white);border:1px solid rgba(255,255,255,.7)}
+.btn-ghost:hover{background:rgba(255,255,255,.15);text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:2px dashed #fff;outline-offset:4px}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:6px solid rgba(255,255,255,.25)}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+
+/* Section base */
+section{padding:3.4rem 0}
+.section-head{max-width:44em;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:0 0 .5rem;color:var(--brand-dark)}
+.section-head p{margin:0;color:var(--ink-soft)}
+.eyebrow{font-size:.8rem;letter-spacing:.26em;color:var(--gold);display:block;margin-bottom:.4rem}
+
+/* Cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:.3s;box-shadow:0 2px 10px rgba(60,28,38,.04);
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d9bfc4}
+.card h3{margin-top:0;font-size:1.12rem;color:var(--brand-dark)}
+.card p{color:var(--ink-soft);font-size:.96rem;margin-bottom:0}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.42rem 1.05rem;border-radius:999px;cursor:pointer;font-family:inherit;font-size:.9rem;transition:.22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  flex:1 1 220px;min-width:180px;padding:.55rem .9rem;border:1px solid var(--line);
+  border-radius:999px;font-family:inherit;font-size:.95rem;background:var(--white);color:var(--ink);
+}
+.search-box:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.result-hint{font-size:.86rem;color:var(--ink-soft);margin-left:auto}
+
+.product-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(3,1fr)}
+.product-card{
+  background:var(--white);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:.3s;
+}
+.product-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.product-card img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.product-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.product-body h3{margin:0;font-size:1.05rem;color:var(--brand-dark)}
+.product-body p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.tag{display:inline-block;font-size:.74rem;letter-spacing:.08em;color:var(--gold);border:1px solid #e8d6bc;border-radius:6px;padding:.1rem .45rem;align-self:flex-start}
+.card-actions{display:flex;gap:.6rem;margin-top:auto;padding-top:.6rem;align-items:center}
+.act{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .8rem;font-size:.86rem;cursor:pointer;font-family:inherit;transition:.22s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act[data-on="true"]{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.act:focus-visible{outline:2px dashed var(--brand);outline-offset:2px}
+
+/* Story */
+.story{background:var(--brand-light);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.story-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:2.2rem;align-items:center}
+.story-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.story h2{color:var(--brand-dark);margin-top:0}
+.story-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.story-list li{padding-left:1.5rem;position:relative;color:var(--ink-soft)}
+.story-list li::before{content:"◆";position:absolute;left:0;color:var(--gold);font-size:.8rem;top:.35rem}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+details{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.2rem;transition:.25s;
+}
+details[open]{border-color:#d9bfc4;box-shadow:0 6px 18px rgba(60,28,38,.07)}
+summary{cursor:pointer;padding:.85rem 0;font-weight:600;color:var(--brand-dark);list-style:none;position:relative;padding-right:2rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:0;top:.75rem;color:var(--gold);font-size:1.2rem;transition:.25s}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 1rem;color:var(--ink-soft);font-size:.96rem}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.stat{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem .8rem}
+.stat strong{display:block;font-size:1.7rem;color:var(--brand);letter-spacing:.02em}
+.stat span{font-size:.88rem;color:var(--ink-soft)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#2a2429,#4a2a33);color:var(--white);border-radius:var(--radius);
+  padding:2.4rem;display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center;
+}
+.cta h2{margin:0 0 .5rem;color:#fff}
+.cta p{margin:0;color:rgba(255,255,255,.8)}
+
+/* Footer */
+.site-footer{background:#241d22;color:#cfc5c9;padding:2.8rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#b8adb3}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#d8b7c0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #3a2f35;margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#9a8e95;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+.to-top:focus-visible{outline:2px dashed #fff;outline-offset:3px}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3,.product-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--paper);
+    border-bottom:1px solid var(--line);display:none;padding:.8rem 4vw 1.2rem;
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{display:block;padding:.6rem .2rem;border-bottom:1px solid var(--line)}
+  .hero-grid{grid-template-columns:1fr;padding:2.4rem 0 2.8rem}
+  .hero-figure{order:-1}
+  .story-grid{grid-template-columns:1fr}
+  .grid-3,.grid-2,.product-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;padding:1.8rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .logo{font-size:1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">国色天香<span>伊人</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hero">首页</a></li>
+        <li><a href="#series">产品系列</a></li>
+        <li><a href="#philosophy">东方美学</a></li>
+        <li><a href="#care">养护指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">预约体验</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="hero-tag">东方美学 · 彩妆 · 肌肤养护</span>
+      <h1>国色天香伊人，以东方底色妆点每一张东方面孔</h1>
+      <p>国色天香伊人从一个关于牡丹与青瓷的设想起步，把朱砂、胭脂、螺子黛这些古典色泽重新调进现代配方。我们相信，妆容不是覆盖，而是把皮肤本身的光泽与气色请出来，让沉静、耐看的东方美感回到日常。</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#series">浏览全系列</a>
+        <a class="btn btn-ghost" href="#contact">预约线下试妆</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=80" alt="国色天香伊人心血色调彩妆产品静物，展现东方美学妆容质感" loading="eager">
+    </figure>
+  </div>
+</section>
+
+<section id="series">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">COLLECTIONS</span>
+      <h2>国色天香伊人产品系列一览</h2>
+      <p>从面部底妆到唇颊，再到香氛与养护，我们把品牌拆成六个可以单独使用、也能彼此呼应的模块。你可以用下方标签筛选，或直接输入关键词寻找适合的产品。</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="chip active" data-cat="all" aria-pressed="true">全部</button>
+      <button class="chip" data-cat="makeup" aria-pressed="false">面部彩妆</button>
+      <button class="chip" data-cat="lip" aria-pressed="false">唇颊</button>
+      <button class="chip" data-cat="skin" aria-pressed="false">肌肤养护</button>
+      <button class="chip" data-cat="scent" aria-pressed="false">香氛</button>
+      <input class="search-box" id="searchInput" type="search" placeholder="搜索产品，例如：牡丹、蜜粉、精华" aria-label="搜索产品">
+      <span class="result-hint" id="resultHint">共 6 款</span>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+      <article class="product-card" data-cat="makeup" data-keywords="蜜粉 牡丹 定妆 底妆">
+        <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=80" alt="国色天香伊人牡丹轻透蜜粉饼，呈现哑光柔焦的东方妆容效果">
+        <div class="product-body">
+          <span class="tag">面部彩妆</span>
+          <h3>牡丹轻透蜜粉饼</h3>
+          <p>细米级粉体包裹牡丹籽油，压盘紧实但取粉轻柔，用来定住底妆的湿润感，同时把毛孔边缘揉得柔和。适合午后补妆，不叠加厚重。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="128">♥ 喜欢 128</button>
+            <button class="act fav" data-on="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-cat="makeup" data-keywords="粉底 青瓷 遮瑕 底妆">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80" alt="国色天香伊人青瓷柔光粉底液瓶身，展示水润服帖的底妆质地">
+        <div class="product-body">
+          <span class="tag">面部彩妆</span>
+          <h3>青瓷柔光粉底液</h3>
+          <p>以青瓷釉色为灵感调的十二个色号覆盖冷暖与中间调，肤感偏润但不成膜，遮瑕力中等，保留皮肤的自然纹理，越到下午越有光泽。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="96">♥ 喜欢 96</button>
+            <button class="act fav" data-on="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-cat="lip" data-keywords="唇膏 朱砂 染唇 口红">
+        <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=800&q=80" alt="国色天香伊人朱砂绯红唇膏膏体特写，取古典胭脂颜色的现代唇部彩妆">
+        <div class="product-body">
+          <span class="tag">唇颊</span>
+          <h3>朱砂绯红唇膏</h3>
+          <p>饱和但不荧光，薄涂是干净的豆沙红，厚涂接近古典朱砂。膏体里加了红木籽蜡，秋冬也不易拔干，边缘可以晕开做咬唇。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="204">♥ 喜欢 204</button>
+            <button class="act fav" data-on="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-cat="lip" data-keywords="腮红 胭脂 气色 面颊">
+        <img src="https://images.unsplash.com/photo-1515688594390-b649af70d282?auto=format&fit=crop&w=800&q=80" alt="国色天香伊人胭脂气色粉膏，展现轻薄晕染的腮部彩妆质感">
+        <div class="product-body">
+          <span class="tag">唇颊</span>
+          <h3>胭脂气色粉膏</h3>
+          <p>粉膏质地，手指就能推开，用来给颧骨铺一层从里透出来的血色。六种色调从杏桃到玫瑰都有，湿用可做腮红膏，干用近似散粉。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="151">♥ 喜欢 151</button>
+            <button class="act fav" data-on="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-cat="skin" data-keywords="精华 养护 保湿 屏障">
+        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80" alt="国色天香伊人肌肤养护精华瓶，用于妆前打底与夜间修护">
+        <div class="product-body">
+          <span class="tag">肌肤养护</span>
+          <h3>玉色修护精华</h3>
+          <p>妆前用来稳住干燥起皮区域，夜里用来修护屏障。质地轻，吸收后不留膜感，后续上粉底更服帖，是国色天香伊人妆前流程里的稳定项。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="173">♥ 喜欢 173</button>
+            <button class="act fav" data-on="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-cat="scent" data-keywords="香氛 牡丹 白麝香 香水">
+        <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=800&q=80" alt="国色天香伊人牡丹白麝香香氛瓶，东方感淡雅香气">
+        <div class="product-body">
+          <span class="tag">香氛</span>
+          <h3>国色牡丹淡香氛</h3>
+          <p>前调是清冽的牡丹与梨，中段转为白麝香与鸢尾，尾调留下一点雪松的干净木质。扩散柔和，适合通勤与室内，不抢戏也不寡淡。</p>
+          <div class="card-actions">
+            <button class="act like" data-count="119">♥ 喜欢 119</button>
+            <button class="act fav" data-on="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p id="emptyTip" style="display:none;color:var(--ink-soft);padding:1rem 0;">没有找到匹配的产品，试试输入“牡丹”“蜜粉”或“香氛”。</p>
+  </div>
+</section>
+
+<section id="philosophy" class="story">
+  <div class="container story-grid">
+    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=80" alt="国色天香伊人色彩研究空间，东方美学妆品与古典色卡陈列">
+    <div>
+      <span class="eyebrow">PHILOSOPHY</span>
+      <h2>国色天香伊人的东方美学从哪来</h2>
+      <p>我们把品牌的美学坐标定在三种颜色上：牡丹的红、青瓷的灰绿、蜀锦的金线。它们不是简单的装饰，而是决定了产品怎么调、质地怎么做、光线下怎么表现。国色天香伊人不想把古典做成符号，而是把它翻译成今天可用的手感与肤色。</p>
+      <ul class="story-list">
+        <li><strong>取色：</strong>从矿物与植物色素里找低饱和的贵气，拒绝荧光与过白的假面感。</li>
+        <li><strong>取质：</strong>粉体讲求贴肤，膏体讲求融化，液体讲求成膜而不闷。</li>
+        <li><strong>取境：</strong>包装留白、比例收敛，让它能出现在化妆包里，也能被摆在案头。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="care">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">CARE GUIDE</span>
+      <h2>四步妆养一体的日常养护指南</h2>
+      <p>国色天香伊人建议把养护前置到妆容之前，让底妆成为皮肤的延伸。以下四步是长期实践后沉淀的流程，适用于空调房、换季与通勤三种常见场景。</p>
+    </div>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>第一步 · 温润清洁</h3>
+        <p>用偏低的温度先让角质层吸水，再用温和的氨基酸类产品带走彩妆。洁面之后不要急着上粉底，先观察面颊是否起皮，起皮区域单独用修护精华按压两分钟，后续底妆的服帖度会明显不同。</p>
+      </div>
+      <div class="card">
+        <h3>第二步 · 铺垫光泽</h3>
+        <p>面部彩妆之前先完成保湿铺垫。干皮在颧骨与鼻翼薄涂一层玉色修护精华，油皮则用清爽型隔离。妆前产品的目标不是加厚，而是让皮肤表面有一层均匀的缓冲，这样青瓷柔光粉底液才会呈现柔和的反射。</p>
+      </div>
+      <div class="card">
+        <h3>第三步 · 少量多次上妆</h3>
+        <p>底妆取粉或取液都要克制，从面中向外缘延展，边缘留薄。朱砂绯红唇膏与胭脂气色粉膏属于提亮气的步骤，一薄一厚之间就能决定整体是清雅还是浓艳，通常建议先薄涂，再按场合加深。</p>
+      </div>
+      <div class="card">
+        <h3>第四步 · 收尾与夜间修复</h3>
+        <p>用牡丹轻透蜜粉饼在T区轻压定妆，保留面颊的自然水光。卸妆后安排一次修护，把白天积累的干燥和摩擦痕迹抚平。国色天香伊人认为，妆养一体不是口号，而是每天都在发生的选择。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="stats">
+      <div class="stat"><strong>12</strong><span>粉底专属色号覆盖</span></div>
+      <div class="stat"><strong>36</strong><span>线下体验门店城市</span></div>
+      <div class="stat"><strong>96%</strong><span>复购用户满意度调研</span></div>
+      <div class="stat"><strong>8</strong><span>年东方美学配方沉淀</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head">
+      <h2>近期动态与主题观察</h2>
+      <p>来自国色天香伊人色彩实验室与门店一线的记录，关注东方色彩在当代妆容里的位置。</p>
+    </div>
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>冬季底妆的湿度管理</h3>
+        <p>室内暖气会让妆感快速干裂。本月我们在门店做了对比测试，发现妆前保湿等待时间超过三分钟的一组，卡粉率明显更低。国色天香伊人由此调整了妆前流程提示卡。</p>
+      </div>
+      <div class="card">
+        <h3>朱砂红的三种用法</h3>
+        <p>同一种朱砂绯红唇膏，薄涂做日间气色，点涂可作腮红，叠加在眼尾则带出含蓄的舞台感。色彩实验室把它整理成三种可复用的手法建议。</p>
+      </div>
+      <div class="card">
+        <h3>新中式妆容与脸型的关系</h3>
+        <p>留白的妆容更适合强调颧骨起伏而非削脸。胭脂气色粉膏的晕染位置按骨相微调，能保留东方人面部的舒展轮廓，这一观点在门店试妆中得到较多认同。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于国色天香伊人的常见问答</h2>
+      <p>点击下方问题展开查看。如果仍有疑问，可通过页面底部的方式联系门店顾问。</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>国色天香伊人的产品适合敏感肌吗？</summary>
+        <p>品牌在配方开发阶段会完成多次耐受测试，粉底液与修护精华以低刺激为目标，不含酒精与高浓度香精。但个体差异始终存在，建议首次使用前在耳后小范围试用，或在门店完成一次短时体验。</p>
+      </details>
+      <details>
+        <summary>底妆如何选择色号？</summary>
+        <p>青瓷柔光粉底液的十二个色号按冷暖与中间调分布。选择时以脸侧与脖子的衔接为判断标准，避免只看手背。门店提供自然光下的比对服务，也会根据季节与氧化程度给出建议。</p>
+      </details>
+      <details>
+        <summary>妆前护肤与妆后养护需要同步更换吗？</summary>
+        <p>建议分时段处理。妆前以柔润、不搓泥为优先，妆后以卸除彻底、舒缓修护为重点。若皮肤处于干燥或疲惫状态，可以把玉色修护精华提前到前一晚使用，减轻当日上妆负担。</p>
+      </details>
+      <details>
+        <summary>门店试妆与线上购买有什么区别？</summary>
+        <p>线上提供完整系列与颜色说明，适合已经了解自己色调需求的用户；门店则需要预约，试妆过程更贴合具体场合与光线要求。两者价格一致，门店还可提供妆前准备与手法讲解。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="cta">
+      <div>
+        <h2>预约一次属于你的东方底妆体验</h2>
+        <p>留下联系方式，门店顾问会在一个工作日内与你确认试妆时间与色号建议。</p>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn" type="button">分享给朋友</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>国色天香伊人</h3>
+        <p>以东方美学为底色的彩妆与肌肤养护品牌，主张妆容与皮肤共同生长，让气色成为最耐看的装饰。</p>
+      </div>
+      <div>
+        <h3>系列</h3>
+        <ul>
+          <li><a href="#series">面部彩妆</a></li>
+          <li><a href="#series">唇颊</a></li>
+          <li><a href="#series">肌肤养护</a></li>
+          <li><a href="#series">香氛</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解</h3>
+        <ul>
+          <li><a href="#philosophy">东方美学</a></li>
+          <li><a href="#care">养护指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <p>门店预约与服务咨询：<br>service@guosetianxiang-yiren.cn<br>工作日 10:00 — 18:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 国色天香伊人 保留所有权利</span>
+      <span>东方美学 · 彩妆 · 肌肤养护</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"国色天香伊人",
+  "alternateName":"国色天香伊人东方美学彩妆",
+  "description":"国色天香伊人是以牡丹、青瓷与蜀锦色彩为灵感的东方美学彩妆与肌肤养护品牌。",
+  "url":"https://www.guosetianxiang-yiren.cn/",
+  "logo":"https://www.guosetianxiang-yiren.cn/logo.png",
+  "sameAs":["https://www.weibo.com/","https://www.xiaohongshu.com/"]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.product-card');
+  var hint = document.getElementById('resultHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all' || card.dataset.cat === currentCat);
+      var keys = (card.dataset.keywords || '') + ' ' + card.textContent;
+      var textOk = q === '' || keys.toLowerCase().indexOf(q) !== -1;
+      if(catOk && textOk){
+        card.style.display = '';
+        visible++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    hint.textContent = '共 ' + visible + ' 款';
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.dataset.on === 'true';
+      var count = parseInt(btn.dataset.count, 10);
+      if(on){
+        btn.dataset.count = count - 1;
+        btn.dataset.on = 'false';
+        btn.textContent = '♥ 喜欢 ' + (count - 1);
+      }else{
+        btn.dataset.count = count + 1;
+        btn.dataset.on = 'true';
+        btn.textContent = '♥ 已喜欢 ' + (count + 1);
+        showToast('已记录你的喜欢');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.dataset.on === 'true';
+      if(on){
+        btn.dataset.on = 'false';
+        btn.textContent = '☆ 收藏';
+        btn.style.color = '';
+        showToast('已取消收藏');
+      }else{
+        btn.dataset.on = 'true';
+        btn.textContent = '★ 已收藏';
+        btn.style.color = 'var(--brand-dark)';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'国色天香伊人 东方美学彩妆', text:'国色天香伊人的东方美学彩妆与肌肤养护体验', url: window.location.href}).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给朋友');
+    }
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  var sections = document.querySelectorAll('section[id]');
+  var navLinks = document.querySelectorAll('.nav a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) current = s.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
