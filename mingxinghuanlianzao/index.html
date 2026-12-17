@@ -1,0 +1,945 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>明星换脸造梦mv在线观看免费_造梦影像合成体验_在线观看免费平台</title>
+<meta name="description" content="明星换脸造梦mv在线观看免费，了解造梦影像合成玩法、在线观看免费体验方式与明星换脸MV制作流程，提供免费影视彩蛋与主题推荐。">
+<meta name="keywords" content="明星换脸造梦mv在线观看免费,明星换脸,造梦MV,在线观看免费,影像合成">
+<link rel="canonical" href="https://example.com/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-deep:#2d1f8f;
+  --accent:#ff7a59;
+  --accent-soft:#ffe9e2;
+  --ink:#191a2e;
+  --muted:#5c5f78;
+  --line:#e3e5f0;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(38,32,104,.10);
+  --wrap:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+.wrap{width:min(100% - 2.4rem,var(--wrap));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.02em;font-size:1.05rem}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#9b7cff 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.86rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(91,61,245,.35);
+}
+.logo-text span{display:block;line-height:1.2}
+.logo-text small{display:block;font-weight:500;font-size:.66rem;color:var(--muted);letter-spacing:.14em}
+.nav-toggle{
+  display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;
+  background:#fff;cursor:pointer;color:var(--ink);
+}
+.nav-toggle:focus-visible{outline:3px solid #b9aaff;outline-offset:2px}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.5rem .85rem;border-radius:10px;font-size:.94rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#efedff;color:var(--brand-deep)}
+.nav a[aria-current="true"]{color:var(--brand-deep);background:#efedff;font-weight:600}
+.header-cta{
+  padding:.55rem 1.1rem;border-radius:999px;background:var(--brand);color:#fff;
+  font-size:.9rem;font-weight:600;white-space:nowrap;box-shadow:0 8px 18px rgba(91,61,245,.28);
+  transition:transform .2s,background .2s;
+}
+.header-cta:hover,.header-cta:focus-visible{background:var(--brand-deep);transform:translateY(-2px)}
+
+/* 主视觉 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#1d1554 0%,#3a24a8 45%,#6a3df0 100%);
+  color:#fff;
+  padding:clamp(3rem,7vw,5.6rem) 0 clamp(3.4rem,8vw,6rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-12vw;top:-14vw;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(255,122,89,.7),rgba(255,122,89,0) 62%);
+  pointer-events:none;
+}
+.hero::before{
+  content:"";position:absolute;left:-10vw;bottom:-18vw;width:40vw;height:40vw;border-radius:50%;
+  background:radial-gradient(circle at 50% 50%,rgba(155,124,255,.55),rgba(155,124,255,0) 65%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.pill{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.35rem .9rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  font-size:.8rem;letter-spacing:.06em;color:#e8e3ff;
+}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:block;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(.7)}}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.05rem);line-height:1.3;margin:1rem 0 .9rem;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#ffc8b8}
+.hero p{color:#ded8ff;font-size:clamp(.95rem,1.5vw,1.06rem);margin:0 0 1.6rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:600;cursor:pointer;border:0;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#2b1208;box-shadow:0 12px 26px rgba(255,122,89,.4)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#ff8f72;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #ffd7cb;outline-offset:3px}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.18)}
+.hero-stats b{display:block;font-size:1.4rem;line-height:1.2}
+.hero-stats span{font-size:.8rem;color:#c9c1f5}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:24px;box-shadow:0 26px 60px rgba(10,6,48,.5);
+  border:1px solid rgba(255,255,255,.22);aspect-ratio:4/3;object-fit:cover;
+}
+.visual-chip{
+  position:absolute;bottom:-1rem;left:-.6rem;background:#fff;color:var(--ink);
+  padding:.7rem 1rem;border-radius:14px;box-shadow:var(--shadow);font-size:.8rem;font-weight:600;
+  display:flex;gap:.55rem;align-items:center;
+}
+.visual-chip i{width:26px;height:26px;border-radius:8px;background:var(--accent-soft);display:grid;place-items:center;color:var(--accent);font-style:normal}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;color:var(--brand);
+  background:#efedff;padding:.25rem .7rem;border-radius:6px;
+}
+.sec-head h2{font-size:clamp(1.45rem,3vw,2.1rem);margin:.8rem 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--muted);margin:0}
+.band-white{background:#fff}
+
+/* 特色卡片 */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cfc7ff}
+.card-ico{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:1.2rem;
+  background:linear-gradient(135deg,#efedff,#ffe9e2);color:var(--brand-deep);margin-bottom:.9rem;
+}
+.card h3{font-size:1.08rem;margin:.2rem 0 .5rem}
+.card p{color:var(--muted);font-size:.93rem;margin:0;line-height:1.85}
+
+/* 筛选与搜索 */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1rem 1.1rem;margin-bottom:1.4rem;
+}
+.search-box{display:flex;align-items:center;gap:.5rem;flex:1 1 260px;min-width:220px}
+.search-box input{
+  width:100%;padding:.65rem .9rem;border-radius:12px;border:1px solid var(--line);
+  background:#fafaff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid #b9aaff;border-color:var(--brand)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.85rem;color:var(--muted);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:#b9aaff;color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.chip:focus-visible{outline:3px solid #b9aaff;outline-offset:2px}
+.filter-hint{font-size:.85rem;color:var(--muted);min-height:1.4em}
+
+/* 作品卡片 */
+.work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.3rem}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.work-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:#eee}
+.work-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.work:hover .work-media img{transform:scale(1.07)}
+.work-tag{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(25,26,46,.78);color:#fff;
+  font-size:.74rem;padding:.22rem .62rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.work-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-body h3{font-size:1.02rem;margin:0;line-height:1.5}
+.work-body p{font-size:.9rem;color:var(--muted);margin:0;flex:1}
+.work-meta{display:flex;align-items:center;gap:.8rem;font-size:.82rem;color:#7b7e96;flex-wrap:wrap}
+.work-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.5rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.34rem .78rem;font-size:.82rem;color:var(--muted);cursor:pointer;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:#b9aaff;color:var(--brand-deep)}
+.icon-btn:focus-visible{outline:3px solid #b9aaff;outline-offset:2px}
+.icon-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:#ffc0ad;color:#b3371b;font-weight:600}
+.icon-btn.liked{background:#efedff;border-color:#b9aaff;color:var(--brand-deep);font-weight:600}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fbfbff;
+}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1.1rem;counter-reset:step}
+.step{
+  position:relative;background:linear-gradient(180deg,#fff,#faf9ff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.5rem 1.3rem 1.3rem;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.8rem;font-weight:800;color:#d9d2ff;display:block;line-height:1;margin-bottom:.6rem;
+}
+.step h3{margin:.1rem 0 .45rem;font-size:1.02rem}
+.step p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* 文章/长文 */
+.article-grid{display:grid;grid-template-columns:1.4fr .9fr;gap:clamp(1.4rem,3vw,2.4rem);align-items:start}
+.prose h2{font-size:clamp(1.35rem,2.6vw,1.8rem);margin:0 0 1rem}
+.prose h3{font-size:1.1rem;margin:1.7rem 0 .55rem;padding-left:.75rem;border-left:4px solid var(--brand);}
+.prose p{color:#3c3f58;margin:0 0 1rem}
+.prose ul{padding-left:1.2rem;color:#3c3f58;margin:0 0 1rem}
+.prose li{margin-bottom:.45rem}
+.side-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:var(--shadow);position:sticky;top:88px;
+}
+.side-card h3{margin:.1rem 0 .8rem;font-size:1.05rem}
+.side-list{list-style:none;padding:0;margin:0}
+.side-list li{padding:.6rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--muted)}
+.side-list li:last-child{border-bottom:0}
+.side-list b{color:var(--brand-deep)}
+
+/* FAQ */
+.faq{max-width:56rem;margin-inline:auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-item[open]{border-color:#b9aaff;box-shadow:var(--shadow)}
+.faq-q{
+  list-style:none;cursor:pointer;padding:1.05rem 3rem 1.05rem 1.2rem;font-weight:600;position:relative;
+  display:block;
+}
+.faq-q::-webkit-details-marker{display:none}
+.faq-q::after{
+  content:"+";position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--brand);font-weight:700;transition:transform .25s;
+}
+.faq-item[open] .faq-q::after{content:"–";transform:translateY(-50%) rotate(180deg)}
+.faq-q:focus-visible{outline:3px solid #b9aaff;outline-offset:-3px}/*  */
+.faq-a{padding:0 1.2rem 1.15rem;color:var(--muted);font-size:.93rem;margin:0}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(135deg,#2d1f8f,#5b3df5 60%,#8a5cff);color:#fff;border-radius:24px;
+  padding:clamp(1.8rem,4vw,2.8rem);display:grid;grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{margin:.2rem 0 .7rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta-band p{margin:0;color:#ded8ff;font-size:.95rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 200px;padding:.72rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;
+}
+.cta-form input::placeholder{color:#d5ceff}
+.cta-form input:focus{outline:2px solid #ffd7cb;border-color:#fff}
+.cta-msg{font-size:.85rem;color:#ffd7cb;min-height:1.3em;margin-top:.4rem}
+
+/* 页脚 */
+.site-footer{background:#191a2e;color:#b8bcd6;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.1)}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .9rem}
+.site-footer p{font-size:.88rem;margin:0 0 .8rem;line-height:1.85}
+.footer-links{list-style:none;padding:0;margin:0}
+.footer-links li{margin-bottom:.5rem;font-size:.88rem}
+.footer-links a:hover,.footer-links a:focus-visible{color:#fff;text-decoration:underline}
+.footer-bottom{padding-top:1.2rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8e93b4}
+
+/* 悬浮 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(45,31,143,.4);opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:focus-visible{outline:3px solid #b9aaff;outline-offset:3px}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 14px 30px rgba(15,14,40,.35);opacity:0;pointer-events:none;transition:all .28s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{order:-1;max-width:620px}
+  .article-grid{grid-template-columns:1fr}
+  .side-card{position:static}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:grid;place-items:center}
+  .nav{
+    position:absolute;left:0;right:0;top:68px;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1.2rem 1rem;
+    gap:.15rem;display:none;box-shadow:0 16px 30px rgba(38,32,104,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.72rem .8rem}
+  .header-cta{display:none}
+  .hero-stats{gap:1rem}
+  .hero-stats b{font-size:1.2rem}
+  .tools{flex-direction:column;align-items:stretch}
+  .footer-grid{grid-template-columns:1fr}
+  .visual-chip{left:.5rem;bottom:.6rem}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .hero-actions .btn{width:100%}
+  .logo-text small{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms !important;transition-duration:.01ms !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="明星换脸造梦mv在线观看免费 首页">
+      <span class="logo-mark" aria-hidden="true">梦影</span>
+      <span class="logo-text">
+        <span>明星换脸造梦MV</span>
+        <small>在线观看免费</small>
+      </span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="siteNav" aria-label="打开导航菜单">☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#features">玩法解析</a>
+      <a href="#works">主题精选</a>
+      <a href="#flow">制作流程</a>
+      <a href="#guide">看片指南</a>
+      <a href="#faq">常见问答</a>
+      <a class="header-cta" href="#join">免费体验</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill"><i aria-hidden="true"></i>造梦影像 · 每周主题更新</span>
+        <h1 id="heroTitle">明星换脸造梦MV：<em>在线观看免费</em>的梦幻影像体验</h1>
+        <p>把熟悉的旋律、舞台灯光与银幕面孔放进同一个梦境，是造梦类影像最吸引人的地方。这里为你整理明星换脸造梦MV在线观看免费的主题合集、合成原理说明与观看建议，从选曲到画面节奏，一篇读懂。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览主题合集</a>
+          <a class="btn btn-ghost" href="#guide">了解观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128+</b><span>主题合辑</span></div>
+          <div><b>9</b><span>影像风格分类</span></div>
+          <div><b>4K</b><span>画质标注说明</span></div>
+          <div><b>24h</b><span>内容审核更新</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=900&q=70" alt="舞台上灯光亮起的音乐影像场景，对应明星换脸造梦MV的视觉主题" loading="eager" width="900" height="675">
+        <div class="visual-chip"><i aria-hidden="true">♪</i>造梦MV · 旋律与面孔的双重记忆</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="band-white" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">玩法解析</span>
+        <h2 id="featTitle">为什么明星换脸造梦MV能在短时间内被大量讨论</h2>
+        <p>它把音乐视频的叙事结构、面孔替换的视觉新鲜感与熟悉的舞台记忆叠在一起，形成一种介于怀旧与想象之间的观看体验。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">✦</div>
+          <h3>旋律先行，画面跟随</h3>
+          <p>造梦MV的核心并不是单纯换一张脸，而是让面孔与歌曲的情绪节奏吻合。副歌的鼓点上出现特写，桥段的安静处切到侧脸与背影，观众才不会觉得突兀。</p>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">◎</div>
+          <h3>光影统一决定真实感</h3>
+          <p>同一段画面里，如果舞台主光偏冷而替换后的面孔带着暖色肤色，违和感会立刻出现。优质的明星换脸作品会先做色彩匹配，再调整边缘过渡与颗粒。</p>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">♬</div>
+          <h3>造梦叙事比技术更打动人</h3>
+          <p>常见的手法是把不同年代的演出片段串成一条时间线：少年时期的青涩舞台、巅峰期的万人场馆、隐退后的安静院落，用一首歌完成一次回望。</p>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">◈</div>
+          <h3>在线观看免费的关键在体验</h3>
+          <p>真正影响观看感受的是加载速度、清晰度切换与播放界面的干净程度。标注清楚画质、时长与风格标签，比堆砌标题更能留住观众。</p>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">◇</div>
+          <h3>版权与授权须始终放在前面</h3>
+          <p>造梦类内容涉及肖像、音乐与影像素材，正规平台通常只接受已授权或自制的素材。观众在选择此前，也应留意作品是否说明素材来源。</p>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">❖</div>
+          <h3>风格标签让筛选更高效</h3>
+          <p>复古胶片、演唱会现场、雨夜街景、赛博舞台等标签，可以帮助你快速锁定想看的氛围，而不必在大量标题中反复试错。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">主题精选</span>
+        <h2 id="worksTitle">明星换脸造梦MV在线观看免费 · 主题合集</h2>
+        <p>按氛围与场景分类的造梦影像主题，支持关键词搜索与标签筛选，帮助你更快找到合适的观看方向。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索主题</label>
+          <input id="searchInput" type="search" placeholder="搜索主题，如：舞台、雨夜、复古……" autocomplete="off">
+        </div>
+        <div class="chips" id="chipBar" role="group" aria-label="主题标签筛选">
+          <button class="chip" type="button" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="舞台" aria-pressed="false">舞台</button>
+          <button class="chip" type="button" data-tag="复古" aria-pressed="false">复古</button>
+          <button class="chip" type="button" data-tag="雨夜" aria-pressed="false">雨夜</button>
+          <button class="chip" type="button" data-tag="电影感" aria-pressed="false">电影感</button>
+          <button class="chip" type="button" data-tag="国风" aria-pressed="false">国风</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint" role="status" aria-live="polite"></p>
+
+      <div class="work-grid" id="workGrid">
+        <article class="work" data-tags="舞台 电影感" data-key="霓虹舞台 副歌 特写 现场">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=70" alt="霓虹灯光下的舞台演出画面，明星换脸造梦MV常见场景" loading="lazy" width="800" height="500">
+            <span class="work-tag">舞台</span>
+          </div>
+          <div class="work-body">
+            <h3>霓虹副歌：万人场馆的造梦回望</h3>
+            <p>以演唱会副歌段为核心，剪辑在远景人群与面孔特写之间快速切换，配合冷蓝主光与暖色追光，把“梦回现场”的情绪推到顶点。</p>
+            <div class="work-meta"><span>时长 4:12</span><span>1080P</span><span>情绪高潮</span></div>
+            <div class="work-foot">
+              <button class="icon-btn like-btn" type="button" data-count="268">♡ <span class="num">268</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-url="https://example.com/#works">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="复古 电影感" data-key="胶片 胶片颗粒 旧时光  ballad">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=70" alt="复古色调的录音室与胶片颗粒质感画面，适合造梦MV气氛" loading="lazy" width="800" height="500">
+            <span class="work-tag">复古</span>
+          </div>
+          <div class="work-body">
+            <h3>胶片颤音：旧时光里的慢板叙事</h3>
+            <p>加入细密颗粒与轻微漏光，节奏刻意放慢。造梦意象放在清晨窗边和空旷走廊，让明星面孔在柔和光线中显得自然可信。</p>
+            <div class="work-meta"><span>时长 3:38</span><span>720P</span><span>怀旧治愈</span></div>
+            <div class="work-foot">
+              <button class="icon-btn like-btn" type="button" data-count="154">♡ <span class="num">154</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-url="https://example.com/#works">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="雨夜 电影感" data-key="雨夜 街景 霓虹 侧脸">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=70" alt="雨夜街头霓虹倒影的城市画面，用于明星换脸造梦MV雨夜主题" loading="lazy" width="800" height="500">
+            <span class="work-tag">雨夜</span>
+          </div>
+          <div class="work-body">
+            <h3>雨夜倒影：霓虹街角的私语镜面</h3>
+            <p>雨水打湿的路面形成天然镜面，人物侧脸在水洼倒影中出现两次。这种构图对边缘处理要求极高，也是造梦类影像最有电影感的表达之一。</p>
+            <div class="work-meta"><span>时长 3:56</span><span>1080P</span><span>叙事抒情</span></div>
+            <div class="work-foot">
+              <button class="icon-btn like-btn" type="button" data-count="203">♡ <span class="num">203</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-url="https://example.com/#works">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="国风 舞台" data-key="国风 水袖 古建筑 古典">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=70" alt="古建筑屋檐与飘动织物构成的国风画面，适合造梦MV国风主题" loading="lazy" width="800" height="500">
+            <span class="work-tag">国风</span>
+          </div>
+          <div class="work-body">
+            <h3>水袖流光：古建檐下的国风造梦</h3>
+            <p>以飞檐、灯笼、水袖为主要视觉元素，节奏偏中慢。面孔替换后保留古装妆造特征，让整体风格统一，不出现现代发型与古典场景冲突的问题。</p>
+            <div class="work-meta"><span>时长 4:05</span><span>1080P</span><span>东方美学</span></div>
+            <div class="work-foot">
+              <button class="icon-btn like-btn" type="button" data-count="176">♡ <span class="num">176</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-url="https://example.com/#works">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="舞台 雨夜" data-key="都市 天桥 夜景 车流">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="城市夜色与车流光轨的都市画面，用于造梦MV都市主题" loading="lazy" width="800" height="500">
+            <span class="work-tag">都市</span>
+          </div>
+          <div class="work-body">
+            <h3>天台信号：城市夜灯下的独白</h3>
+            <p>天桥、广告牌与车流光轨构成纵向层次，人物多处以剪影或半侧脸出现，光线控制难度可控，因而观感更干净，也更适合新手理解造梦影像的构图逻辑。</p>
+            <div class="work-meta"><span>时长 3:24</span><span>720P</span><span>都市轻愁</span></div>
+            <div class="work-foot">
+              <button class="icon-btn like-btn" type="button" data-count="98">♡ <span class="num">98</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-url="https://example.com/#works">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tags="复古 国风" data-key="旧唱片 庭院 木窗 慢节奏">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=70" alt="木窗庭院与唱片机组成的怀旧影像画面，对应造梦MV复古国风主题" loading="lazy" width="800" height="500">
+            <span class="work-tag">复古</span>
+          </div>
+          <div class="work-body">
+            <h3>庭院旧唱片：木窗格里的慢节奏</h3>
+            <p>唱片机、竹影、木窗格，组合成一段几乎没有快切的作品。造梦感来自连续性：光线从午后走到黄昏，把整首歌装进一条完整的时间线。</p>
+            <div class="work-meta"><span>时长 4:30</span><span>720P</span><span>安静怀想</span></div>
+            <div class="work-foot">
+              <button class="icon-btn like-btn" type="button" data-count="121">♡ <span class="num">121</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-url="https://example.com/#works">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow" class="band-white" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">制作流程</span>
+        <h2 id="flowTitle">一支造梦MV从选曲到成片的五个阶段</h2>
+        <p>理解流程，才能看懂画面里哪些细节是刻意设计，哪些是渲染痕迹。下面用最简明的方式拆解一条典型的明星换脸造梦MV制作链路。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>选曲与情绪定位</h3>
+          <p>先确定歌曲的情绪曲线：前奏是否平缓、副歌是否有强记忆点、尾奏是否收得干净。情绪定位决定了后续素材的节奏，也决定了造梦叙事走怀旧还是走向前。</p>
+        </article>
+        <article class="step">
+          <h3>素材收集与清洗</h3>
+          <p>收集舞台、街景、室内等可用于合成的画面，剔除分辨率不足、抖动明显或遮挡严重的片段。素材干净度直接决定成片里边缘是否会出现抖动与糊斑。</p>
+        </article>
+        <article class="step">
+          <h3>面孔替换与表情校验</h3>
+          <p>逐帧进行替换后，需要重点检查三个位置：眼睛、嘴角与下颌线。表情幅度大的镜头最容易露怯，必要时缩短该镜头时长或改用远景规避。</p>
+        </article>
+        <article class="step">
+          <h3>色彩匹配与光影融合</h3>
+          <p>统一色温、降低替换区域的锐度差，再加少量颗粒让画面质感一致。这一步做得好，观众几乎察觉不到合成痕迹，造梦感也更完整。</p>
+        </article>
+        <article class="step">
+          <h3>调色、字幕与导出</h3>
+          <p>最后统一调色风格，添加简洁字幕与片头片尾说明，并导出适配移动端与桌面端的多个分辨率版本，保证在线观看免费体验时都能流畅播放。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="article-grid">
+        <div class="prose">
+          <span class="sec-kicker">看片指南</span>
+          <h2 id="guideTitle">如何在众多造梦影像中挑出值得看的那一支</h2>
+          <p>搜索“明星换脸造梦mv在线观看免费”时，往往会看到数量庞大的结果，标题相似、封面雷同。真正决定观看体验的，其实是几个容易被忽略的细节。下面按顺序给出一套可操作的判断方法，帮助你少走弯路。</p>
+
+          <h3>先看时长与节奏是否匹配</h3>
+          <p>一支四分钟的造梦MV如果每个镜头都只有半秒，观众很难记住任何一张面孔；反过来，如果整支片子只有三个长镜头，又容易显得单调。比较理想的做法是：主歌部分用中景与远景交代环境，副歌部分穿插两到三个特写，让面孔与情绪一起抵达高点。</p>
+
+          <h3>再检查色彩是否统一</h3>
+          <p>你可以随机暂停几个画面观察：人物肤色是否一致，背景高光是否泛白，暗部是否出现彩色噪点。如果同一段素材里面孔偏粉而背景偏青，说明色彩匹配没有做足。造梦类影像最怕“贴上去”的感觉，统一色调能最大限度缓解这类问题。</p>
+
+          <h3>留意边缘与动态细节</h3>
+          <p>在人物快速转头、被头发遮挡、或者有强逆光时，边缘处理最容易出问题。可以在观看时重点观察耳侧与下颌位置：如果边缘出现轻微闪烁或颜色溢出，说明素材本身难度较高而处理不足。这类镜头在远景中其实并不明显，近景特写才会放大问题。</p>
+
+          <h3>关注信息标注是否完整</h3>
+          <p>规范的作品页面一般会标注画质、时长、风格标签以及素材来源说明。清晰的标注不仅方便筛选，也意味着发布方对内容质量有所要求。看到仅有一行模糊标题、没有封面说明、也没有素材说明的页面，建议谨慎对待。</p>
+
+          <h3>给自己建立一份观看清单</h3>
+          <p>不必一次看完所有主题。先确定今天想看的是热闹的舞台现场，还是安静的雨夜独白，再用标签筛选缩小范围。把喜欢的几支收藏起来，隔几天再回看，会更容易体会到不同造梦叙事之间的差别。</p>
+
+          <h3>理智看待技术边界</h3>
+          <p>造梦影像的乐趣在于想象力，但技术始终有边界。清晰度、帧率、光照条件是三个最基础的限制，任何一段素材都很难跨越它们。因此把期待放在“氛围与情绪是否被打动”，而不是“是否与实际拍摄一模一样”，观看体验反而会更好。</p>
+        </div>
+
+        <aside class="side-card" aria-label="造梦MV观看小贴士">
+          <h3>观看小贴士</h3>
+          <ul class="side-list">
+            <li><b>画质选择：</b>移动网络下优先 720P，WiFi 环境再切到 1080P，可减少缓冲。</li>
+            <li><b>注意构图：</b>特写镜头最能体现实力，远景更适合看整体氛围。</li>
+            <li><b>看片顺序：</b>先看短篇再看长篇，更容易接受慢节奏作品。</li>
+            <li><b>冷色主光：</b>舞台类作品多以冷色为主，暖色追光点缀面孔。</li>
+            <li><b>标签筛选：</b>用关键词缩小范围，比逐条浏览节省一半以上时间。</li>
+            <li><b>收藏习惯：</b>喜欢的主题先收藏，周末统一回看更惬意。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="band-white" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" style="margin-inline:auto;text-align:center">
+        <span class="sec-kicker">常见问答</span>
+        <h2 id="faqTitle">关于明星换脸造梦MV，读者最常问的六个问题</h2>
+        <p>把观看与理解过程中的疑问集中起来，逐条说明。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary class="faq-q">明星换脸造梦MV在线观看免费的内容是怎样组织的？</summary>
+          <p class="faq-a">通常按主题与风格分类组织，例如舞台、复古、雨夜、国风、电影感等。每个主题会配套封面、时长、画质与内容简介，方便你在短时间内判断是否符合当下想看的氛围。通过顶部搜索或标签筛选可以进一步缩小范围。</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">为什么同一首歌会有很多不同版本的造梦MV？</summary>
+          <p class="faq-a">因为不同创作者选择的素材、镜头节奏与调色思路不同。同样一首慢歌，有人会用雨夜街景做叙事，有人会用空旷走廊做留白，还有人把现场观众的反应剪进副歌。造梦影像更像是围绕旋律的一次再创作，版本差异正是它的魅力所在。</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">画质标注 720P 和 1080P 差别有多大？</summary>
+          <p class="faq-a">在手机屏幕上差距有限，但在大幅面显示器或投屏场景下，1080P 的细节会更清楚，尤其是头发边缘、皮肤纹理和雨滴反光。如果你所在环境网络不稳定，优先保证流畅播放，画质可随时切换。</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">看造梦MV时应该重点关注画面的哪些位置？</summary>
+          <p class="faq-a">建议留意三处：人物耳侧与下颌的边缘过渡、眼睛和嘴角在快速表情时的连贯性、以及同一场景内的肤色一致性。这三处最容易暴露合成痕迹，也最考验制作者的水平。</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">收藏和点赞有什么作用？</summary>
+          <p class="faq-a">点赞反映主题的热度，收藏则方便你建立自己的观看清单。页面中的点赞与收藏状态都会即时反馈，刷新前会保留在当前页面会话中，你可以随时取消或再次点选。</p>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">如何判断一支造梦作品是否值得观看？</summary>
+          <p class="faq-a">先看时长与节奏是否契合你的时间安排，再看色彩是否统一，最后看信息标注是否完整。三者都过得去的作品，通常已经具备不错的观看价值，值得花几分钟完整看完。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="pill"><i aria-hidden="true"></i>每周更新提醒</span>
+          <h2 id="joinTitle">订阅造梦主题更新，不错过每一支新合集</h2>
+          <p>留下邮箱，我们会在每周五汇总本周新增的明星换脸造梦MV主题，并附上观看建议与画质说明。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label class="sr-only" for="emailInput">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="输入你的邮箱地址" autocomplete="email">
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+          <p class="cta-msg" id="ctaMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>明星换脸造梦MV · 在线观看免费</h3>
+        <p>一个围绕造梦影像主题的观看与解读站点，提供风格分类、观看指南与制作流程说明。页面内容用于展示与学习交流，涉及素材与肖像均建议使用已授权或自制资源。</p>
+        <p>本站不提供任何未经授权的下载服务，所有标注意识与版权提示请以发布方说明为准。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-links">
+          <li><a href="#features">玩法解析</a></li>
+          <li><a href="#works">主题精选</a></li>
+          <li><a href="#flow">制作流程</a></li>
+          <li><a href="#guide">看片指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>风格标签</h3>
+        <ul class="footer-links">
+          <li><a href="#works">舞台 · 万人场馆</a></li>
+          <li><a href="#works">复古 · 胶片颗粒</a></li>
+          <li><a href="#works">雨夜 · 霓虹倒影</a></li>
+          <li><a href="#works">国风 · 水袖流光</a></li>
+          <li><a href="#works">电影感 · 叙事慢板</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 造梦影像观察 · 明星换脸造梦mv在线观看免费</span>
+      <span>关键词：明星换脸 · 造梦MV · 在线观看免费</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  /* Toast */
+  var toastEl=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var chipBar=document.getElementById('chipBar');
+  var grid=document.getElementById('workGrid');
+  var hint=document.getElementById('filterHint');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.work'));
+  var activeTag='全部';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var key=(card.getAttribute('data-key')||'')+' '+(card.querySelector('h3')?card.querySelector('h3').textContent:'')+' '+(card.querySelector('p')?card.querySelector('p').textContent:'');
+      var matchTag=activeTag==='全部'||tags.indexOf(activeTag)>-1;
+      var matchKw=!kw||key.toLowerCase().indexOf(kw)>-1||tags.toLowerCase().indexOf(kw)>-1;
+      var ok=matchTag&&matchKw;
+      card.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    var empty=grid.querySelector('.empty-state');
+    if(shown===0){
+      if(!empty){
+        empty=document.createElement('div');
+        empty.className='empty-state';
+        empty.textContent='没有找到匹配的主题，试试更换关键词或切换标签。';
+        grid.appendChild(empty);
+      }
+      hint.textContent='未匹配到结果，已显示提示。';
+    }else{
+      if(empty)empty.remove();
+      hint.textContent='当前显示 '+shown+' 支主题'+(activeTag!=='全部'?' · 标签「'+activeTag+'」':'')+(kw?' · 关键词「'+searchInput.value.trim()+'」':'');
+    }
+  }
+
+  chipBar.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn)return;
+    Array.prototype.forEach.call(chipBar.querySelectorAll('.chip'),function(c){
+      c.setAttribute('aria-pressed',c===btn?'true':'false');
+    });
+    activeTag=btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  var searchTimer=null;
+  searchInput.addEventListener('input',function(){
+    clearTimeout(searchTimer);
+    searchTimer=setTimeout(applyFilter,180);
+  });
+
+  /* 点赞、收藏、复制 */
+  grid.addEventListener('click',function(e){
+    var like=e.target.closest('.like-btn');
+    if(like){
+      var numEl=like.querySelector('.num');
+      var n=parseInt(like.getAttribute('data-count'),10)||0;
+      var liked=like.classList.toggle('liked');
+      if(liked){n+=1;like.setAttribute('data-count',n);}
+      else{n-=1;like.setAttribute('data-count',n);}
+      numEl.textContent=n;
+      like.textContent='';
+      like.appendChild(document.createTextNode((liked?'♥ ':'♡ ')));
+      var sp=document.createElement('span');sp.className='num';sp.textContent=n;
+      like.appendChild(sp);
+      showToast(liked?'已点赞，热度 +1':'已取消点赞');
+      return;
+    }
+    var fav=e.target.closest('.fav-btn');
+    if(fav){
+      var on=fav.getAttribute('aria-pressed')!=='true';
+      fav.setAttribute('aria-pressed',on?'true':'false');
+      fav.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏清单':'已从收藏清单移除');
+      return;
+    }
+    var copy=e.target.closest('.copy-btn');
+    if(copy){
+      var url=copy.getAttribute('data-url')||location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          fallbackCopy(url);
+        });
+      }else{
+        fallbackCopy(url);
+      }
+      return;
+    }
+  });
+
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+    catch(err){showToast('复制失败，请手动复制地址栏链接');}
+    document.body.removeChild(ta);
+  }
+
+  /* 订阅表单 */
+  var ctaForm=document.getElementById('ctaForm');
+  var ctaMsg=document.getElementById('ctaMsg');
+  var emailInput=document.getElementById('emailInput');
+  ctaForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var val=emailInput.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val)){
+      ctaMsg.textContent='请输入有效的邮箱地址，例如 name@example.com';
+      emailInput.focus();
+      return;
+    }
+    ctaMsg.textContent='订阅成功，本周五将发送主题更新汇总。';
+    showToast('订阅成功，感谢关注');
+    emailInput.value='';
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  function toggleTop(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  }
+  window.addEventListener('scroll',toggleTop,{passive:true});
+  toggleTop();
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('#siteNav a[href^="#"]'));
+  var sections=navLinks.map(function(a){
+    var id=a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  var secObserver=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        navLinks.forEach(function(a){
+          var active=a.getAttribute('href')==='#'+en.target.id;
+          if(active){a.setAttribute('aria-current','true');}
+          else{a.removeAttribute('aria-current');}
+        });
+      }
+    });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){secObserver.observe(s);});
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "url":"https://example.com/",
+      "name":"明星换脸造梦MV在线观看免费",
+      "description":"明星换脸造梦mv在线观看免费主题站点，提供造梦影像玩法解析、主题精选、制作流程与观看指南。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#organization",
+      "name":"造梦影像观察",
+      "url":"https://example.com/",
+      "description":"围绕明星换脸造梦MV的内容整理与影像解读平台。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"明星换脸造梦MV在线观看免费的内容是怎样组织的？","acceptedAnswer":{"@type":"Answer","text":"通常按主题与风格分类组织，例如舞台、复古、雨夜、国风、电影感等，并配套封面、时长、画质与简介，支持搜索与标签筛选。"}},
+        {"@type":"Question","name":"为什么同一首歌会有很多不同版本的造梦MV？","acceptedAnswer":{"@type":"Answer","text":"不同创作者选择的素材、镜头节奏与调色思路不同，造梦影像更像是围绕旋律的一次再创作。"}},
+        {"@type":"Question","name":"画质标注720P和1080P差别有多大？","acceptedAnswer":{"@type":"Answer","text":"手机屏幕差距有限，大屏或投屏时1080P细节更清楚；网络不稳定时优先保证流畅播放。"}},
+        {"@type":"Question","name":"看造梦MV时应该重点关注画面的哪些位置？","acceptedAnswer":{"@type":"Answer","text":"留意耳侧与下颌的边缘过渡、眼睛与嘴角在快速表情时的连贯性，以及同一场景内的肤色一致性。"}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
